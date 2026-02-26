@@ -77,26 +77,6 @@ Below are exemplars for each celestial object in a replication of the sol system
                         ]
                     }
                 ]
-            },
-            {
-                "anchor": "second little gay star",
-                "children": [
-                    "mercury",
-                    "venus",
-                    {
-                        "anchor": "earth",
-                        "children": [
-                            "luna"
-                        ]
-                    },
-                    {
-                        "anchor": "mars",
-                        "children": [
-                            "phebos",
-                            "deimos"
-                        ]
-                    }
-                ]
             }
         ],
         "belts": [
