@@ -28,23 +28,6 @@ Below are exemplars for each celestial object in a replication of the sol system
     }
 }   
 ```
-### Exemplar Moon
-```json
-{
-    "type": "ssfw:moon",
-    "parameters": {
-        "atmosphere": {
-            ""
-        },
-        "mantle": {
-            ""
-        },
-        "dimension": "ssfw:moon",
-        "diameter": 100,
-        "name": "luna"
-    }
-}
-```
 ### Exemplar Belt
 ```json
 {
