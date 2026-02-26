@@ -1,9 +1,9 @@
 Below are exemplars for each celestial object in a replication of the sol system, the systems location is the universe origin.
 
-### Exemplar Planet
+### Exemplar Celestial Body
 ```json
 {
-    "type": "ssfw:planet",
+    "type": "ssfw:body",
     "parameters": {
         "atmosphere": {
             "ssfw:oxygen": 0.29,
@@ -78,16 +78,49 @@ Below are exemplars for each celestial object in a replication of the sol system
 ### Exemplar System
 ```json
 {
-    "type": "ssfw:system",
+    "type": "sfm:system",
     "parameters": {
-        "planets": [
-            "earth",
-            "mars",
-            "mercury"
-        ],
-        "location": [ 0,0,0 ],
-        "stars": [
-            "sol"
+        "hierarchy" : [
+            {
+                "anchor": "sol",
+                "children": [
+                    "mercury",
+                    "venus",
+                    {
+                        "anchor": "earth",
+                        "children": [
+                            "luna"
+                        ]
+                    },
+                    {
+                        "anchor": "mars",
+                        "children": [
+                            "phebos",
+                            "deimos"
+                        ]
+                    }
+                ]
+            },
+            {
+                "anchor": "second little gay star",
+                "children": [
+                    "mercury",
+                    "venus",
+                    {
+                        "anchor": "earth",
+                        "children": [
+                            "luna"
+                        ]
+                    },
+                    {
+                        "anchor": "mars",
+                        "children": [
+                            "phebos",
+                            "deimos"
+                        ]
+                    }
+                ]
+            }
         ],
         "belts": [
             "kuiper"
