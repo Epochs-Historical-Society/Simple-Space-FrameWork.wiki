@@ -63,6 +63,7 @@ Below are exemplars for each celestial object in a replication of the sol system
                 "children": [
                     "mercury",
                     "venus",
+                    "kuiper",
                     {
                         "anchor": "earth",
                         "children": [
@@ -78,9 +79,6 @@ Below are exemplars for each celestial object in a replication of the sol system
                     }
                 ]
             }
-        ],
-        "belts": [
-            "kuiper"
         ],
         "name": "solarSystem"
     }
