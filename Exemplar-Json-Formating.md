@@ -63,7 +63,7 @@ Below are exemplars for each celestial object in a replication of the sol system
                 "children": [
                     "mercury",
                     "venus",
-                    "kuiper",
+                    "kuiper"
                     {
                         "anchor": "earth",
                         "children": [
@@ -84,3 +84,45 @@ Below are exemplars for each celestial object in a replication of the sol system
     }
 }
 ```
+
+### Exemplar Multi Star System
+```json
+{
+    "type": "sfm:system",
+    "parameters": {
+        "hierarchy" : [
+            {
+                "anchor": "ssfw:barycenter",
+                "children": [
+                    {
+                        "anchor": "ssfw:barycenter",
+                        "children": [
+                            "AlphaCentauriA",
+                            {
+                                "anchor": "AlphaCentauriB",
+                                "children": [
+                                    "B1",
+                                    "B2"
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "anchor": "ProximaCentauri",
+                        "children": [
+                            "C1"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "name": "centauriSystem"
+    }
+}
+```
+
+### Error cases
+
+If a celestial object (star, body or belt) is referenced more than once, this causes a duplication error, and is not allowed (due to it creating 2 exit points when leaving a celestial body)
+
+If 3 stars orbit a single barycenter, this is not allowed as it causes a 3-Body-Problem error, and is a chaotic system. Stable Systems Only.
