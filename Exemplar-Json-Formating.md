@@ -18,12 +18,6 @@ Below are exemplars for each celestial object in a replication of the sol system
         },
         "dimension": "minecraft:overworld",
         "diameter": 1000001,
-        "moons": [
-            "luna"
-        ],
-        "rings": [
-            ""
-        ],
         "name": "earth"
     }
 }   
