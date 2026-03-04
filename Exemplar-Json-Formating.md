@@ -42,8 +42,12 @@ Below are exemplars for each celestial object in a replication of the sol system
 {
     "type": "ssfw:star",
     "parameters": {
+        // Luminosity values less than 0's "consume" light and as such indicates that this star is a black hole.
         "luminosity": 100000,
-        "temprature": 10000000,
+        // The above and below values indicate the position on the hHertzsprung–Russell diagram
+        "temperature": 10000000,
+        // Note that distance values are only relevant in the case of star orbiting star/ barycentre and not when the star is the lowest anchor in the system (same is applicable for planets/generic bodies)
+        "distance": 100,
         "composition": {
             "ssfw:hydrogen": 0.95,
             "ssfw:helium": 0.05
@@ -55,7 +59,7 @@ Below are exemplars for each celestial object in a replication of the sol system
 ### Exemplar System
 ```json
 {
-    "type": "sfm:system",
+    "type": "ssfw:system",
     "parameters": {
         "hierarchy" : [
             {
@@ -88,7 +92,7 @@ Below are exemplars for each celestial object in a replication of the sol system
 ### Exemplar Multi Star System
 ```json
 {
-    "type": "sfm:system",
+    "type": "ssfw:system",
     "parameters": {
         "hierarchy" : [
             {
