@@ -17,6 +17,7 @@ Below are exemplars for each celestial object in a replication of the sol system
             "minecraft:stone": 1.12
         },
         "dimension": "minecraft:overworld",
+        "distance": 1,
         "diameter": 1000001,
         "name": "earth"
     }
