@@ -52,7 +52,7 @@ Below are exemplars for each celestial object in a replication of the sol system
         "composition": {
             "ssfw:hydrogen": 0.95,
             "ssfw:helium": 0.05
-        }
+        },
         "name": "sol"
     }
 }
